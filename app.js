@@ -4,108 +4,73 @@ const OWNER_WA = "201147729020";
 
 const PRODUCTS = [
   {
-    id: "sada",
-    name: "بن سادة",
-    cat: "سادة",
-    desc: "تحميص وسط، طعم متوازن يناسب كل يوم.",
-    weight: "١ كجم",
-    price: 520,
-    img: "beans-sada.webp",
+    id: "turki-250",
+    name: "قهوة تركي ٢٥٠ جم",
+    cat: "تركي",
+    desc: "طحن ناعم للكنكة، تعبئة المحل.",
+    weight: "٢٥٠ جم",
+    price: 185,
+    img: "beans-turki.webp",
     badge: "الأكثر مبيعًا"
   },
   {
-    id: "mohwag",
-    name: "بن محوج",
+    id: "mohwag-100",
+    name: "قهوة تركي محوج ١٠٠ جم",
     cat: "محوج",
     desc: "محوّج بالهيل والمستكة على الطريقة المصرية.",
-    weight: "١ كجم",
-    price: 680,
+    weight: "١٠٠ جم",
+    price: 95,
     img: "beans-mohwag.webp"
   },
   {
-    id: "turki",
-    name: "بن تركي مطحون",
+    id: "turki-1kg",
+    name: "قهوة تركي ١ كجم",
     cat: "تركي",
-    desc: "طحن ناعم مخصوص للكنكة، رغوة ثابتة.",
+    desc: "٤ أكياس × ٢٥٠ جم — أوفر للبيت.",
     weight: "١ كجم",
-    price: 640,
-    img: "beans-turki.webp"
+    price: 690,
+    img: "beans-sada.webp"
   },
   {
-    id: "espresso",
-    name: "خلطة إسبريسو",
-    cat: "إسبريسو",
-    desc: "خلطة للمكينة، كريمة غنية وطعم قوي.",
-    weight: "١ كجم",
-    price: 780,
+    id: "bundle-brass",
+    name: "باقة القهوة + البراد",
+    cat: "باقات",
+    desc: "كيس ٢٥٠ جم + براد نحاس.",
+    weight: "باقة",
+    price: 450,
     img: "beans-espresso.webp",
-    badge: "جديد"
-  },
-  {
-    id: "habashy",
-    name: "بن حبشية",
-    cat: "مناشئ",
-    desc: "إثيوبي بحموضة خفيفة وريحة فاكهية.",
-    weight: "٥٠٠ جم",
-    price: 460,
-    img: "beans-habashy.webp"
-  },
-  {
-    id: "colombian",
-    name: "بن كولومبي",
-    cat: "مناشئ",
-    desc: "تحميص غامق وجسم تقيل، مناسب للفلتر.",
-    weight: "٥٠٠ جم",
-    price: 430,
-    img: "beans-colombian.webp"
-  },
-  {
-    id: "drink-turki",
-    name: "قهوة تركي (كوب)",
-    cat: "مشروبات",
-    desc: "تتحضّر على الرمل، بتتقدّم مع مياه.",
-    weight: "كوب",
-    price: 45,
-    img: "drink-turki.webp"
-  },
-  {
-    id: "drink-latte",
-    name: "لاتيه",
-    cat: "مشروبات",
-    desc: "إسبريسو مع حليب مبخّر ورغوة ناعمة.",
-    weight: "كوب",
-    price: 65,
-    img: "drink-latte.webp"
+    badge: "جديد",
+    badgeStyle: "green"
   }
 ];
 
 const OFFERS = [
   {
-    id: "bundle-month",
-    name: "باقة الشهر",
-    desc: "٣ كيلو: بن سادة + محوج + تركي. توفير ١٢٠ ج عن سعرهم لوحدهم.",
-    price: 1720,
-    was: 1840,
-    save: "توفير ١٢٠ ج",
+    id: "offer-week",
+    name: "عرض الأسبوع",
+    desc: "٢ × ٢٥٠ جم تركي + ١ محوج ١٠٠ جم — توفير ٨٠ ج.",
+    price: 420,
+    was: 465,
+    save: "توفير ٤٥ ج",
+    img: "beans-turki.webp"
+  },
+  {
+    id: "offer-host",
+    name: "باقة الضيافة",
+    desc: "٤ أكياس ٢٥٠ جم + براد نحاس — للضيوف والمناسبات.",
+    price: 890,
+    was: 990,
+    save: "توفير ١٠٠ ج",
     img: "beans-sada.webp"
   },
   {
-    id: "bundle-mohwag",
-    name: "عرض المحوج",
-    desc: "٢ كيلو بن محوج بسعر خاص — للبيوت اللي بتحب المحوج.",
-    price: 1290,
-    was: 1360,
-    save: "توفير ٧٠ ج",
-    img: "beans-mohwag.webp"
-  },
-  {
-    id: "bundle-trial",
-    name: "باقة التجربة",
-    desc: "٤ أكياس ٢٥٠ جم: سادة، محوج، تركي، إسبريسو — تجرب كل حاجة.",
+    id: "offer-gift",
+    name: "باقة الهدية",
+    desc: "كيس بن المهندس الورقي + براد + عبوتين ٢٥٠ جم.",
     price: 690,
     was: 760,
     save: "توفير ٧٠ ج",
-    img: "beans-espresso.webp"
+    img: "beans-habashy.webp"
   }
 ];
 
@@ -142,7 +107,7 @@ function renderProducts() {
   grid.innerHTML = list.map(p => `
     <article class="card">
       <div class="card-media">
-        ${p.badge ? `<span class="badge">${p.badge}</span>` : ""}
+        ${p.badge ? `<span class="badge${p.badgeStyle ? " " + p.badgeStyle : ""}">${p.badge}</span>` : ""}
         <img src="${p.img}" alt="${p.name}" loading="lazy" width="640" height="480">
       </div>
       <div class="card-body">

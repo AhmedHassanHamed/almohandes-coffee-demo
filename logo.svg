@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="شعار بن المهندس">
+  <ellipse cx="100" cy="100" rx="88" ry="92" fill="none" stroke="#0a6a55" stroke-width="8"/>
+  <g fill="none" stroke="#0a6a55" stroke-width="7" stroke-linecap="round">
+    <ellipse cx="100" cy="100" rx="40" ry="56" transform="rotate(-16 100 100)"/>
+    <path d="M100 50 C 113 72, 87 92, 100 114 C 113 136, 89 146, 100 150"/>
+  </g>
+  <g fill="#0a6a55">
+    <path d="M30 92 l3.6 7.4 8.2 1.2 -6 5.8 1.4 8.1 -7.2 -3.8 -7.2 3.8 1.4 -8.1 -6 -5.8 8.2 -1.2z"/>
+    <path d="M28 118 l2.6 5.3 5.9 .9 -4.3 4.1 1 5.8 -5.2 -2.7 -5.2 2.7 1 -5.8 -4.3 -4.1 5.9 -.9z" opacity=".8"/>
+    <path d="M170 92 l3.6 7.4 8.2 1.2 -6 5.8 1.4 8.1 -7.2 -3.8 -7.2 3.8 1.4 -8.1 -6 -5.8 8.2 -1.2z"/>
+    <path d="M172 118 l2.6 5.3 5.9 .9 -4.3 4.1 1 5.8 -5.2 -2.7 -5.2 2.7 1 -5.8 -4.3 -4.1 5.9 -.9z" opacity=".8"/>
+  </g>
+</svg>
