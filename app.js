@@ -10,7 +10,7 @@ const PRODUCTS = [
     desc: "طحن ناعم للكنكة، تعبئة المحل.",
     weight: "٢٥٠ جم",
     price: 185,
-    img: "beans-turki.webp",
+    img: "beans-turki.webp?v=3",
     badge: "الأكثر مبيعًا"
   },
   {
@@ -20,7 +20,7 @@ const PRODUCTS = [
     desc: "محوّج بالهيل والمستكة على الطريقة المصرية.",
     weight: "١٠٠ جم",
     price: 95,
-    img: "beans-mohwag.webp"
+    img: "beans-mohwag.webp?v=3"
   },
   {
     id: "turki-1kg",
@@ -29,7 +29,7 @@ const PRODUCTS = [
     desc: "٤ أكياس × ٢٥٠ جم — أوفر للبيت.",
     weight: "١ كجم",
     price: 690,
-    img: "beans-sada.webp"
+    img: "beans-sada.webp?v=3"
   },
   {
     id: "bundle-brass",
@@ -38,7 +38,7 @@ const PRODUCTS = [
     desc: "كيس ٢٥٠ جم + براد نحاس.",
     weight: "باقة",
     price: 450,
-    img: "beans-espresso.webp",
+    img: "beans-espresso.webp?v=3",
     badge: "جديد",
     badgeStyle: "green"
   }
@@ -52,7 +52,7 @@ const OFFERS = [
     price: 420,
     was: 465,
     save: "توفير ٤٥ ج",
-    img: "beans-turki.webp"
+    img: "beans-turki.webp?v=3"
   },
   {
     id: "offer-host",
@@ -61,7 +61,7 @@ const OFFERS = [
     price: 890,
     was: 990,
     save: "توفير ١٠٠ ج",
-    img: "beans-sada.webp"
+    img: "beans-sada.webp?v=3"
   },
   {
     id: "offer-gift",
@@ -70,7 +70,7 @@ const OFFERS = [
     price: 690,
     was: 760,
     save: "توفير ٧٠ ج",
-    img: "beans-habashy.webp"
+    img: "beans-habashy.webp?v=3"
   }
 ];
 
