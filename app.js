@@ -1,5 +1,5 @@
 /* بن المهندس — store demo */
-const WA_NUMBER = "201120810890";
+const WA_NUMBER = "201032103341";
 const OWNER_WA = "201147729020";
 
 const PRODUCTS = [
